@@ -2,7 +2,7 @@
     "vorp": {
         "newspaper": {
             "version": "1.0.0",
-            "releaseDate": "2026-11-19",
+            "releaseDate": "2026-11-26",
             "critical": false,
             "changelog": []
         }
@@ -10,7 +10,7 @@
     "rsg": {
         "newspaper": {
             "version": "1.0.0",
-            "releaseDate": "2026-11-19",
+            "releaseDate": "2026-11-26",
             "critical": false,
             "changelog": []
         }
