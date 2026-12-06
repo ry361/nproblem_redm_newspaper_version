@@ -6,12 +6,10 @@
           "critical": false,
           "download": "https://portal.cfx.re/assets/granted-assets",
           "changelog": [
-            { "text": "Multiple newsstands per company: add as many stands as you like for any company, in any town (lib/shared.lua, NMConfig['Newsstands'].stands, use the company id in company = ...)" },
-            { "text": "Managers pick which stand to supply under Office > Management > Supply the newsstands; the office shows the total across all stands" },
-            { "text": "Shared stands (companies = { ... }) can now be supplied by every company in the list" },
-            { "text": "Commands are now English: /readpaper, /paper, /paperpos, /papercustomer, /paperpose" },
-            { "text": "Stand kinds are now box, big, map, cart, counter, vendor (old names still work)" },
-            { "text": "Removed /newsstand: stand positions live only in the config, write the coords of stands you put up in game into lib/shared.lua" }
+            { "text": "Multiple newsstands per company, in any town: add more lines with the same company in NMConfig['Newsstands'].stands. Managers pick which stand to supply in the office." },
+            { "text": "Shared stands (companies = { ... }) can be supplied by every company in the list." },
+            { "text": "Commands are now English: /readpaper, /paper, /paperpos, /papercustomer, /paperpose. Stand kinds: box, big, map, cart, counter, vendor (old names still work)." },
+            { "text": "Removed /gazetebayi: stand positions are config only. Stands you placed in game with it need their coords in lib/shared.lua." }
           ],
           "missingFeatures": [],
           "removed": []
@@ -24,12 +22,10 @@
           "critical": false,
           "download": "https://portal.cfx.re/assets/granted-assets",
           "changelog": [
-            { "text": "Multiple newsstands per company: add as many stands as you like for any company, in any town (lib/shared.lua, NMConfig['Newsstands'].stands, use the company id in company = ...)" },
-            { "text": "Managers pick which stand to supply under Office > Management > Supply the newsstands; the office shows the total across all stands" },
-            { "text": "Shared stands (companies = { ... }) can now be supplied by every company in the list" },
-            { "text": "Commands are now English: /readpaper, /paper, /paperpos, /papercustomer, /paperpose" },
-            { "text": "Stand kinds are now box, big, map, cart, counter, vendor (old names still work)" },
-            { "text": "Removed /newsstand: stand positions live only in the config, write the coords of stands you put up in game into lib/shared.lua" }
+            { "text": "Multiple newsstands per company, in any town: add more lines with the same company in NMConfig['Newsstands'].stands. Managers pick which stand to supply in the office." },
+            { "text": "Shared stands (companies = { ... }) can be supplied by every company in the list." },
+            { "text": "Commands are now English: /readpaper, /paper, /paperpos, /papercustomer, /paperpose. Stand kinds: box, big, map, cart, counter, vendor (old names still work)." },
+            { "text": "Removed /gazetebayi: stand positions are config only. Stands you placed in game with it need their coords in lib/shared.lua." }
           ],
           "missingFeatures": [],
           "removed": []
