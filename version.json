@@ -1,18 +1,38 @@
 {
     "vorp": {
         "newspaper": {
-            "version": "1.0.0",
-            "releaseDate": "2026-11-26",
-            "critical": false,
-            "changelog": []
+          "version": "1.0.1",
+          "releaseDate": "2026-12-06",
+          "critical": false,
+          "download": "https://portal.cfx.re/assets/granted-assets",
+          "changelog": [
+            { "text": "Multiple newsstands per company: add as many stands as you like for any company, in any town (lib/shared.lua, NMConfig['Newsstands'].stands, use the company id in company = ...)" },
+            { "text": "Managers pick which stand to supply under Office > Management > Supply the newsstands; the office shows the total across all stands" },
+            { "text": "Shared stands (companies = { ... }) can now be supplied by every company in the list" },
+            { "text": "Commands are now English: /readpaper, /paper, /paperpos, /papercustomer, /paperpose" },
+            { "text": "Stand kinds are now box, big, map, cart, counter, vendor (old names still work)" },
+            { "text": "Removed /newsstand: stand positions live only in the config, write the coords of stands you put up in game into lib/shared.lua" }
+          ],
+          "missingFeatures": [],
+          "removed": []
         }
     },
     "rsg": {
         "newspaper": {
-            "version": "1.0.0",
-            "releaseDate": "2026-11-26",
-            "critical": false,
-            "changelog": []
+          "version": "1.0.1",
+          "releaseDate": "2026-12-06",
+          "critical": false,
+          "download": "https://portal.cfx.re/assets/granted-assets",
+          "changelog": [
+            { "text": "Multiple newsstands per company: add as many stands as you like for any company, in any town (lib/shared.lua, NMConfig['Newsstands'].stands, use the company id in company = ...)" },
+            { "text": "Managers pick which stand to supply under Office > Management > Supply the newsstands; the office shows the total across all stands" },
+            { "text": "Shared stands (companies = { ... }) can now be supplied by every company in the list" },
+            { "text": "Commands are now English: /readpaper, /paper, /paperpos, /papercustomer, /paperpose" },
+            { "text": "Stand kinds are now box, big, map, cart, counter, vendor (old names still work)" },
+            { "text": "Removed /newsstand: stand positions live only in the config, write the coords of stands you put up in game into lib/shared.lua" }
+          ],
+          "missingFeatures": [],
+          "removed": []
         }
     }
 }
